@@ -57,3 +57,13 @@ If you like this project, consider giving this repository a star. Your support i
 *How fast can you type?*
 
 </div>
+
+
+### 🤝 Contributions
+
+Want to help improve What's Your Speed?
+
+Contributions from everyone are welcome! Whether it's a bug fix, a new theme, performance improvement or a creative idea, feel free to fork the repository and submit a Pull Request.
+
+Let's make typing more fun together! ⌨️
+
